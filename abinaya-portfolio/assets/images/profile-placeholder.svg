@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" fill="none">
+  <defs>
+    <linearGradient id="pr-bg" x1="0" y1="0" x2="520" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="50%" stop-color="#F3E8FF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <linearGradient id="pr-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="560" rx="36" fill="url(#pr-bg)"/>
+  <circle cx="410" cy="110" r="110" fill="#F472B6" opacity="0.22"/>
+  <circle cx="110" cy="460" r="120" fill="#A855F7" opacity="0.2"/>
+  <!-- Stylized vector portrait / monogram card -->
+  <circle cx="260" cy="240" r="136" fill="#FFFFFF" fill-opacity="0.72" stroke="url(#pr-ring)" stroke-width="4"/>
+  <circle cx="260" cy="204" r="52" fill="url(#pr-ring)"/>
+  <path d="M168 334 C180 282 340 282 352 334" fill="url(#pr-ring)"/>
+  <text x="260" y="220" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="38" font-weight="800">AS</text>
+  <!-- Bottom badge inside illustration -->
+  <rect x="108" y="424" width="304" height="68" rx="20" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="260" y="454" text-anchor="middle" fill="#1B1528" font-family="sans-serif" font-size="18" font-weight="700">Abinaya Sri G</text>
+  <text x="260" y="476" text-anchor="middle" fill="#7E22CE" font-family="sans-serif" font-size="13" font-weight="600">Frontend &amp; Software Developer</text>
+</svg>

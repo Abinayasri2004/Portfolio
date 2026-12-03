@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="fl-bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E122B"/>
+      <stop offset="100%" stop-color="#311738"/>
+    </linearGradient>
+    <linearGradient id="fl-btn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#fl-bg)"/>
+  <circle cx="150" cy="110" r="140" fill="#FB7185" opacity="0.14"/>
+  <circle cx="670" cy="390" r="150" fill="#A855F7" opacity="0.16"/>
+  <rect x="48" y="42" width="704" height="416" rx="20" fill="#170F22" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <!-- Nav -->
+  <rect x="76" y="66" width="112" height="16" rx="8" fill="#FB7185"/>
+  <rect x="530" y="64" width="94" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="638" y="62" width="84" height="26" rx="13" fill="url(#fl-btn)"/>
+  <!-- Search & Categories -->
+  <rect x="76" y="108" width="646" height="54" rx="14" fill="#FFFFFF" fill-opacity="0.05"/>
+  <rect x="96" y="124" width="108" height="22" rx="11" fill="url(#fl-btn)"/>
+  <rect x="218" y="124" width="96" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="328" y="124" width="96" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="438" y="124" width="96" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <!-- Menu Cards -->
+  <rect x="76" y="182" width="200" height="248" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FB7185" stroke-opacity="0.3"/>
+  <rect x="92" y="198" width="168" height="106" rx="12" fill="#FB7185" fill-opacity="0.18"/>
+  <circle cx="176" cy="251" r="34" fill="#FDBA74" fill-opacity="0.8"/>
+  <rect x="92" y="320" width="120" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="92" y="344" width="150" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.35"/>
+  <rect x="92" y="380" width="168" height="32" rx="10" fill="url(#fl-btn)"/>
+  <rect x="300" y="182" width="200" height="248" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#A855F7" stroke-opacity="0.3"/>
+  <rect x="316" y="198" width="168" height="106" rx="12" fill="#A855F7" fill-opacity="0.2"/>
+  <circle cx="400" cy="251" r="34" fill="#F9A8D4" fill-opacity="0.85"/>
+  <rect x="316" y="320" width="132" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="316" y="344" width="144" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.35"/>
+  <rect x="316" y="380" width="168" height="32" rx="10" fill="#A855F7"/>
+  <!-- Cart Drawer -->
+  <rect x="524" y="182" width="198" height="248" rx="16" fill="#231635" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="544" y="204" width="90" height="12" rx="6" fill="#F9A8D4"/>
+  <rect x="544" y="232" width="158" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.07"/>
+  <rect x="544" y="286" width="158" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.07"/>
+  <rect x="544" y="376" width="158" height="36" rx="12" fill="url(#fl-btn)"/>
+</svg>

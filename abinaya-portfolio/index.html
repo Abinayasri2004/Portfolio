@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Abinaya Sri G — Aspiring Software Developer & Frontend Developer from Karaikudi, Tamil Nadu, India."
+  />
+  <title>Abinaya Sri G | Frontend &amp; Software Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 Free Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Initial Loading Curtain -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-monogram">
+        <span>AS</span>
+      </div>
+      <p class="preloader-label">Abinaya Sri G</p>
+      <div class="preloader-bar">
+        <span class="preloader-progress"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Ambient Cursor (Desktop Pointer Devices Only) -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Decorative Background Mesh -->
+  <div class="bg-mesh" aria-hidden="true">
+    <span class="mesh-blob blob-pink"></span>
+    <span class="mesh-blob blob-purple"></span>
+    <span class="mesh-blob blob-lilac"></span>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header id="header" class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Abinaya Sri G Home">
+        <span class="brand-badge">AS</span>
+        <span class="brand-text">PORTFOLIO<span class="brand-accent">.</span></span>
+      </a>
+
+      <div class="nav-desktop">
+        <ul class="nav-list" id="nav-list">
+          <li class="nav-indicator" id="nav-indicator" aria-hidden="true"></li>
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn theme-toggle"
+          type="button"
+          aria-label="Toggle dark and light mode"
+          title="Switch theme"
+        >
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">
+          <span>Hire Me</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          class="icon-btn mobile-menu-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#resume" class="mobile-nav-link" data-section="resume">Resume</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a
+          href="assets/resume/Abinaya_Sri_G_Resume.pdf"
+          download="Abinaya_Sri_G_Resume.pdf"
+          class="btn btn-primary btn-full"
+          data-resume-download
+        >
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Download Resume</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badges">
+            <span class="status-pill">
+              <span class="pulse-dot"></span>
+              Open to Entry-Level Developer Roles
+            </span>
+            <span class="location-pill">
+              <i class="fa-solid fa-location-dot"></i>
+              Chennai, India
+            </span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            Abinaya <span class="gradient-text">Sri G</span>
+          </h1>
+
+          <div class="hero-typing-wrap" aria-live="polite">
+            <span class="typing-prefix">I'm an</span>
+            <span id="typed-role" class="typed-role"></span>
+            <span class="typed-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description">
+            Designing and building clean, responsive, and interactive web applications
+            with modern frontend technologies, thoughtful UI/UX craft, and strong Java
+            fundamentals.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>View My Projects</span>
+            </a>
+            <a
+              href="assets/resume/Abinaya_Sri_G_Resume.pdf"
+              download="Abinaya_Sri_G_Resume.pdf"
+              class="btn btn-glass btn-lg"
+              data-resume-download
+            >
+              <i class="fa-solid fa-file-arrow-down"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="hero-socials-label">Connect:</span>
+            <a
+              href="https://github.com/Abinayasri2004"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="GitHub profile"
+            >
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/abinayasri-ganesan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="LinkedIn profile"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="mailto:abi492004sri@gmail.com"
+              class="social-chip"
+              aria-label="Email Abinaya Sri G"
+            >
+              <i class="fa-regular fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Desktop Interactive Showcase Visual -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="hero-card glass-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-pink"></span>
+                <span class="dot dot-purple"></span>
+                <span class="dot dot-mint"></span>
+              </div>
+              <span class="code-filename">developer.profile.js</span>
+            </div>
+
+            <pre class="code-preview"><code><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> <span class="tok-brace">{</span>
+  <span class="tok-key">name</span>: <span class="tok-str">"Abinaya Sri G"</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">"Aspiring Software Developer"</span>,
+  <span class="tok-key">focus</span>: <span class="tok-str">"Frontend &amp; UI/UX"</span>,
+  <span class="tok-key">location</span>: <span class="tok-str">"Karaikudi, TN"</span>,
+  <span class="tok-key">internship</span>: <span class="tok-str">"NSIC Front-End Intern"</span>,
+  <span class="tok-key">stack</span>: [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"React"</span>, <span class="tok-str">"Java"</span>]
+<span class="tok-brace">}</span>;</code></pre>
+
+            <div class="hero-card-metrics">
+              <div class="metric-pill">
+                <i class="fa-solid fa-briefcase"></i>
+                <div>
+                  <strong>NSIC Intern</strong>
+                  <span>Frontend Development</span>
+                </div>
+              </div>
+              <div class="metric-pill">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                  <strong>5 Projects</strong>
+                  <span>Web &amp; UI/UX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-top" aria-hidden="true">
+            <i class="fa-brands fa-react"></i>
+            <span>React.js</span>
+          </div>
+          <div class="floating-badge badge-bottom" aria-hidden="true">
+            <i class="fa-brands fa-figma"></i>
+            <span>Figma UI</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll down</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Introduction</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Passionate about turning ideas into clean, accessible, and engaging user interfaces.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="profile-frame glass-card">
+              <!-- Replace assets/images/profile-placeholder.svg with your own photo if desired -->
+              <img
+                src="assets/images/profile-placeholder.svg"
+                alt="Illustration representing Abinaya Sri G"
+                class="profile-img"
+                loading="lazy"
+              />
+              <div class="profile-caption">
+                <span class="caption-badge">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  B.E. CSE (2022 – 2026)
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal" data-delay="100">
+            <div class="about-card glass-card">
+              <h3 class="about-heading">Aspiring Software Developer | Frontend Developer</h3>
+              <p class="about-text">
+                I am an aspiring Software Developer passionate about designing and developing
+                modern web applications. I enjoy creating clean user interfaces, responsive
+                layouts, and interactive web experiences. I have knowledge of HTML, CSS,
+                JavaScript, React.js, Bootstrap, and Java. I am also interested in learning
+                emerging technologies and continuously improving my development skills.
+              </p>
+
+              <div class="about-highlights">
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                  </div>
+                  <div>
+                    <h4>Clean UI Craft</h4>
+                    <p>Thoughtful spacing, hierarchy, and wireframes designed in Figma.</p>
+                  </div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                  </div>
+                  <div>
+                    <h4>Responsive Layouts</h4>
+                    <p>Cross-device interfaces built with Flexbox, CSS Grid, and Bootstrap.</p>
+                  </div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                  </div>
+                  <div>
+                    <h4>Interactive Experiences</h4>
+                    <p>Dynamic state, smooth transitions, and clean JavaScript &amp; React flows.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="about-info-strip">
+                <div class="info-chip">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Karaikudi, Tamil Nadu, India</span>
+                </div>
+                <div class="info-chip">
+                  <i class="fa-solid fa-building"></i>
+                  <span>Interned at NSIC</span>
+                </div>
+                <div class="info-chip">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>abi492004sri@gmail.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="skills-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Technologies and tools I use to design, build, and collaborate on web applications.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-skill-filter="all" role="tab" aria-selected="true">
+            All Skills
+          </button>
+          <button class="filter-btn" type="button" data-skill-filter="frontend" role="tab" aria-selected="false">
+            Frontend
+          </button>
+          <button class="filter-btn" type="button" data-skill-filter="programming" role="tab" aria-selected="false">
+            Programming
+          </button>
+          <button class="filter-btn" type="button" data-skill-filter="design-tools" role="tab" aria-selected="false">
+            Design &amp; Tools
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card glass-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-html">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <span class="skill-badge">Markup</span>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-desc">Semantic document structure, accessible forms, and SEO-ready layouts.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-css">
+                <i class="fa-brands fa-css3-alt"></i>
+              </div>
+              <span class="skill-badge">Styling</span>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-desc">Flexbox, CSS Grid, responsive breakpoints, custom properties, and animations.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="frontend programming">
+            <div class="skill-top">
+              <div class="skill-icon icon-js">
+                <i class="fa-brands fa-js"></i>
+              </div>
+              <span class="skill-badge">Core Web</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">DOM manipulation, event handling, API integration, and interactive UI logic.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-react">
+                <i class="fa-brands fa-react"></i>
+              </div>
+              <span class="skill-badge">Library</span>
+            </div>
+            <h3 class="skill-name">React.js</h3>
+            <p class="skill-desc">Component-driven interfaces, reusable UI blocks, and state-based rendering.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-bootstrap">
+                <i class="fa-brands fa-bootstrap"></i>
+              </div>
+              <span class="skill-badge">Framework</span>
+            </div>
+            <h3 class="skill-name">Bootstrap</h3>
+            <p class="skill-desc">Rapid responsive grids, utility classes, and cross-device UI components.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="programming">
+            <div class="skill-top">
+              <div class="skill-icon icon-java">
+                <i class="fa-brands fa-java"></i>
+              </div>
+              <span class="skill-badge">Language</span>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">Object-oriented programming fundamentals, problem solving, and core logic.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="design-tools">
+            <div class="skill-top">
+              <div class="skill-icon icon-figma">
+                <i class="fa-brands fa-figma"></i>
+              </div>
+              <span class="skill-badge">UI / UX</span>
+            </div>
+            <h3 class="skill-name">Figma</h3>
+            <p class="skill-desc">Wireframing, responsive prototypes, visual systems, and interactive flows.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-cat="design-tools">
+            <div class="skill-top">
+              <div class="skill-icon icon-git">
+                <i class="fa-brands fa-git-alt"></i>
+              </div>
+              <span class="skill-badge">Workflow</span>
+            </div>
+            <h3 class="skill-name">Git &amp; GitHub</h3>
+            <p class="skill-desc">Version control, branching workflows, repository management, and collaboration.</p>
+            <div class="skill-indicator" aria-hidden="true">
+              <span class="skill-indicator-fill"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Selected Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Web applications, UI/UX redesigns, and interactive frontend projects I have built.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: AgriLink -->
+          <article class="project-card project-featured glass-card reveal">
+            <div class="project-media">
+              <!-- Replace assets/images/agrilink.svg with your project screenshot -->
+              <img
+                src="assets/images/agrilink.svg"
+                alt="AgriLink farmer-to-dealer platform interface preview"
+                loading="lazy"
+              />
+              <span class="project-badge">Featured Platform</span>
+              <div class="project-media-overlay">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass project-detail-btn"
+                  data-project="agrilink"
+                >
+                  <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                  <span>Inspect Details</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">AgriLink</h3>
+                <span class="project-role">Frontend Developer</span>
+              </div>
+              <p class="project-desc">
+                A farmer-to-dealer connecting platform featuring interactive user interfaces,
+                real-time messaging views, dynamic search filters, verification dashboards, and
+                backend Django API integration for live order tracking.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used in AgriLink">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Django API</li>
+              </ul>
+              <div class="project-links">
+                <!-- TODO: Replace href="#" with your AgriLink GitHub repository URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-glass"
+                  data-placeholder-link="AgriLink GitHub Repository"
+                  aria-label="AgriLink GitHub Repository"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <!-- TODO: Replace href="#" with your AgriLink Live Demo URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="AgriLink Live Demo"
+                  aria-label="AgriLink Live Demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: TeaBench -->
+          <article class="project-card glass-card reveal" data-delay="80">
+            <div class="project-media">
+              <!-- Replace assets/images/teabench.svg with your project screenshot -->
+              <img
+                src="assets/images/teabench.svg"
+                alt="TeaBench modern frontend and UI redesign preview"
+                loading="lazy"
+              />
+              <span class="project-badge">Frontend &amp; UI/UX</span>
+              <div class="project-media-overlay">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass project-detail-btn"
+                  data-project="teabench"
+                >
+                  <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                  <span>Inspect Details</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">TeaBench</h3>
+                <span class="project-role">UI/UX &amp; Frontend</span>
+              </div>
+              <p class="project-desc">
+                A modern web-based frontend project and website redesign featuring clean UI
+                layouts, Figma wireframes, interactive product showcases, and streamlined
+                ordering flows.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used in TeaBench">
+                <li>Figma</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <!-- TODO: Replace href="#" with your TeaBench GitHub repository URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-glass"
+                  data-placeholder-link="TeaBench GitHub Repository"
+                  aria-label="TeaBench GitHub Repository"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <!-- TODO: Replace href="#" with your TeaBench Live Demo URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="TeaBench Live Demo"
+                  aria-label="TeaBench Live Demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: FoodLoop -->
+          <article class="project-card glass-card reveal" data-delay="120">
+            <div class="project-media">
+              <!-- Replace assets/images/foodloop.svg with your project screenshot -->
+              <img
+                src="assets/images/foodloop.svg"
+                alt="FoodLoop responsive food ordering web app preview"
+                loading="lazy"
+              />
+              <span class="project-badge">Hackathon Build</span>
+              <div class="project-media-overlay">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass project-detail-btn"
+                  data-project="foodloop"
+                >
+                  <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                  <span>Inspect Details</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">FoodLoop</h3>
+                <span class="project-role">Frontend Developer</span>
+              </div>
+              <p class="project-desc">
+                A responsive food-ordering website clone built during an 8-hour AI-cloning
+                hackathon, featuring interactive menu layouts and dynamic UI components.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used in FoodLoop">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <!-- TODO: Replace href="#" with your FoodLoop GitHub repository URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-glass"
+                  data-placeholder-link="FoodLoop GitHub Repository"
+                  aria-label="FoodLoop GitHub Repository"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <!-- TODO: Replace href="#" with your FoodLoop Live Demo URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="FoodLoop Live Demo"
+                  aria-label="FoodLoop Live Demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: To-Do List Application -->
+          <article class="project-card glass-card reveal" data-delay="160">
+            <div class="project-media">
+              <!-- Replace assets/images/todo.svg with your project screenshot -->
+              <img
+                src="assets/images/todo.svg"
+                alt="To-Do List web application interface preview"
+                loading="lazy"
+              />
+              <span class="project-badge">Productivity App</span>
+              <div class="project-media-overlay">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass project-detail-btn"
+                  data-project="todo"
+                >
+                  <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                  <span>Inspect Details</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">To-Do List Application</h3>
+                <span class="project-role">Web App</span>
+              </div>
+              <p class="project-desc">
+                An interactive task-management web application for adding, organizing,
+                completing, and removing daily tasks with a clean, responsive interface.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used in To-Do List Application">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <!-- TODO: Replace href="#" with your To-Do List GitHub repository URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-glass"
+                  data-placeholder-link="To-Do List GitHub Repository"
+                  aria-label="To-Do List GitHub Repository"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <!-- TODO: Replace href="#" with your To-Do List Live Demo URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="To-Do List Live Demo"
+                  aria-label="To-Do List Live Demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Calculator Application -->
+          <article class="project-card glass-card reveal" data-delay="200">
+            <div class="project-media">
+              <!-- Replace assets/images/calculator.svg with your project screenshot -->
+              <img
+                src="assets/images/calculator.svg"
+                alt="Calculator web application interface preview"
+                loading="lazy"
+              />
+              <span class="project-badge">Utility App</span>
+              <div class="project-media-overlay">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-glass project-detail-btn"
+                  data-project="calculator"
+                >
+                  <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                  <span>Inspect Details</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">Calculator Application</h3>
+                <span class="project-role">Web App</span>
+              </div>
+              <p class="project-desc">
+                A responsive calculator web application supporting core arithmetic operations
+                with clear visual feedback and an intuitive keypad layout.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used in Calculator Application">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <!-- TODO: Replace href="#" with your Calculator GitHub repository URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-glass"
+                  data-placeholder-link="Calculator GitHub Repository"
+                  aria-label="Calculator GitHub Repository"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </a>
+                <!-- TODO: Replace href="#" with your Calculator Live Demo URL -->
+                <a
+                  href="#"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="Calculator Live Demo"
+                  aria-label="Calculator Live Demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME / EXPERIENCE SECTION ==================== -->
+    <section id="resume" class="resume-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Credentials</span>
+          <h2 class="section-title">Experience &amp; <span class="gradient-text">Resume</span></h2>
+          <p class="section-subtitle">
+            My internship experience, academic background, certification, and downloadable resume.
+          </p>
+        </div>
+
+        <div class="resume-grid">
+          <div class="timeline-column reveal">
+            <div class="timeline-card glass-card">
+              <div class="timeline-tabs" role="tablist" aria-label="Resume highlights">
+                <button class="timeline-tab active" type="button" data-tab="experience" role="tab" aria-selected="true">
+                  <i class="fa-solid fa-briefcase"></i>
+                  <span>Internship</span>
+                </button>
+                <button class="timeline-tab" type="button" data-tab="education" role="tab" aria-selected="false">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <span>Education</span>
+                </button>
+                <button class="timeline-tab" type="button" data-tab="certification" role="tab" aria-selected="false">
+                  <i class="fa-solid fa-award"></i>
+                  <span>Certification</span>
+                </button>
+              </div>
+
+              <!-- Internship Panel -->
+              <div class="timeline-panel active" id="panel-experience" role="tabpanel">
+                <div class="timeline-item">
+                  <span class="timeline-date">June 2025</span>
+                  <h3 class="timeline-title">Frontend Development Internship</h3>
+                  <p class="timeline-org">National Small Industries Corporation (NSIC)</p>
+                  <ul class="timeline-bullets">
+                    <li>Completed a one-month certified internship program in Front-End Development.</li>
+                    <li>Built cross-device web interfaces using CSS Grid, Flexbox, Bootstrap, and JavaScript.</li>
+                    <li>Designed responsive UI wireframes and prototypes in Figma.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Education Panel -->
+              <div class="timeline-panel" id="panel-education" role="tabpanel" hidden>
+                <div class="timeline-item">
+                  <span class="timeline-date">2022 – 2026</span>
+                  <h3 class="timeline-title">B.E. Computer Science and Engineering</h3>
+                  <p class="timeline-org">
+                    Alagappa Chettiar Government College of Engineering and Technology, Karaikudi
+                  </p>
+                  <p class="timeline-meta">CGPA: 7.758</p>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-date">2021 – 2022</span>
+                  <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+                  <p class="timeline-org">
+                    Government Girls Higher Secondary School, Karaikudi
+                  </p>
+                  <p class="timeline-meta">Score: 90.3%</p>
+                </div>
+              </div>
+
+              <!-- Certification Panel -->
+              <div class="timeline-panel" id="panel-certification" role="tabpanel" hidden>
+                <div class="timeline-item">
+                  <span class="timeline-date">August 2024</span>
+                  <h3 class="timeline-title">Junior Grade Typewriting English (30 WPM)</h3>
+                  <p class="timeline-org">
+                    Government of Tamil Nadu, Department of Technical Education
+                  </p>
+                  <p class="timeline-meta">First Class with Distinction</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resume Download Callout Card -->
+          <div class="resume-cta-column reveal" data-delay="120">
+            <div class="resume-download-card glass-card">
+              <div class="resume-icon-wrap">
+                <i class="fa-regular fa-file-pdf"></i>
+              </div>
+              <h3>Download My Resume</h3>
+              <p>
+                Get a complete PDF copy of my education, technical skills, NSIC internship,
+                and frontend projects.
+              </p>
+
+              <div class="resume-file-meta">
+                <span><i class="fa-solid fa-check-circle"></i> Format: PDF</span>
+                <span><i class="fa-solid fa-user"></i> Abinaya Sri G</span>
+              </div>
+
+              <div class="resume-btn-stack">
+                <!-- Place your PDF at assets/resume/Abinaya_Sri_G_Resume.pdf -->
+                <a
+                  href="assets/resume/Abinaya_Sri_G_Resume.pdf"
+                  download="Abinaya_Sri_G_Resume.pdf"
+                  class="btn btn-primary btn-lg btn-full"
+                  data-resume-download
+                >
+                  <i class="fa-solid fa-file-arrow-down"></i>
+                  <span>Download Resume (PDF)</span>
+                </a>
+                <button
+                  type="button"
+                  id="open-resume-preview"
+                  class="btn btn-glass btn-full"
+                >
+                  <i class="fa-regular fa-eye"></i>
+                  <span>Quick Resume Overview</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            Looking for an entry-level frontend or software developer? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card glass-card reveal">
+            <h3>Contact Information</h3>
+            <p class="contact-intro">
+              I am open to software development internships, entry-level roles, and collaborative
+              web projects.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:abi492004sri@gmail.com" class="contact-value">abi492004sri@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-copy="abi492004sri@gmail.com"
+                  aria-label="Copy email address"
+                  title="Copy email"
+                >
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+916379606471" class="contact-value">+91 6379606471</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Karaikudi, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a
+                href="https://github.com/Abinayasri2004"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+              >
+                <i class="fa-brands fa-github"></i>
+                <span>github.com/Abinayasri2004</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/abinayasri-ganesan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+                <span>linkedin.com/in/abinayasri-ganesan</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-card glass-card reveal" data-delay="120">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Opportunity, collaboration, or question"
+                  required
+                />
+                <span class="field-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <div class="field-footer">
+                  <span class="field-error" id="error-message" aria-live="polite"></span>
+                  <span class="char-count" id="message-count">0 / 500</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full" id="submit-btn">
+                <i class="fa-regular fa-paper-plane"></i>
+                <span>Send Message</span>
+              </button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-badge">AS</span>
+          <span class="brand-text">Abinaya Sri G</span>
+        </a>
+        <p class="footer-tagline">
+          Aspiring Software Developer &amp; Frontend Developer based in Karaikudi, Tamil Nadu, India.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a
+          href="https://github.com/Abinayasri2004"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-btn"
+          aria-label="GitHub"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/abinayasri-ganesan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-btn"
+          aria-label="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a
+          href="mailto:abi492004sri@gmail.com"
+          class="footer-social-btn"
+          aria-label="Email"
+        >
+          <i class="fa-regular fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> Abinaya Sri G. All rights reserved.</p>
+      <p class="footer-note">Designed &amp; built with HTML5, CSS3 &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Floating Button -->
+  <button
+    id="back-to-top"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg class="progress-ring" viewBox="0 0 44 44" aria-hidden="true">
+      <circle class="progress-ring-bg" cx="22" cy="22" r="19"></circle>
+      <circle class="progress-ring-bar" id="scroll-progress-circle" cx="22" cy="22" r="19"></circle>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Project Details / Resume Preview Modal -->
+  <div id="info-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

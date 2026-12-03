@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1630"/>
+      <stop offset="55%" stop-color="#2D1E3E"/>
+      <stop offset="100%" stop-color="#1A2622"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg)"/>
+  <circle cx="680" cy="80" r="140" fill="#A855F7" opacity="0.14"/>
+  <circle cx="140" cy="420" r="130" fill="#34D399" opacity="0.12"/>
+  <!-- Browser frame -->
+  <rect x="44" y="38" width="712" height="424" rx="18" fill="#131020" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="44" y="38" width="712" height="42" rx="18" fill="#1C162E"/>
+  <circle cx="72" cy="59" r="6" fill="#F472B6"/>
+  <circle cx="94" cy="59" r="6" fill="#FBBF24"/>
+  <circle cx="116" cy="59" r="6" fill="#34D399"/>
+  <rect x="240" y="49" width="320" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.07"/>
+  <!-- Left sidebar -->
+  <rect x="64" y="100" width="160" height="342" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="82" y="122" width="90" height="14" rx="7" fill="url(#green)"/>
+  <rect x="82" y="158" width="124" height="32" rx="8" fill="#A855F7" fill-opacity="0.22"/>
+  <rect x="82" y="202" width="110" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="82" y="232" width="96" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="82" y="262" width="116" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="82" y="380" width="124" height="42" rx="10" fill="url(#accent)" fill-opacity="0.22" stroke="#F472B6" stroke-opacity="0.35"/>
+  <!-- Top search + filter -->
+  <rect x="244" y="100" width="320" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="576" y="100" width="160" height="38" rx="10" fill="url(#green)" fill-opacity="0.85"/>
+  <!-- Cards grid -->
+  <rect x="244" y="156" width="236" height="132" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#34D399" stroke-opacity="0.35"/>
+  <circle cx="276" cy="188" r="16" fill="#34D399" fill-opacity="0.25"/>
+  <rect x="304" y="178" width="118" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="304" y="198" width="84" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.35"/>
+  <rect x="262" y="226" width="200" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="262" y="248" width="90" height="24" rx="12" fill="url(#accent)"/>
+  <rect x="500" y="156" width="236" height="132" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#A855F7" stroke-opacity="0.35"/>
+  <circle cx="532" cy="188" r="16" fill="#A855F7" fill-opacity="0.3"/>
+  <rect x="560" y="178" width="126" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="560" y="198" width="90" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.35"/>
+  <rect x="518" y="226" width="200" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="518" y="248" width="102" height="24" rx="12" fill="#34D399" fill-opacity="0.85"/>
+  <!-- Bottom live order & chat panel -->
+  <rect x="244" y="306" width="492" height="136" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="266" y="326" width="150" height="12" rx="6" fill="#F9A8D4"/>
+  <rect x="266" y="354" width="280" height="28" rx="14" fill="#A855F7" fill-opacity="0.25"/>
+  <rect x="446" y="392" width="268" height="28" rx="14" fill="#34D399" fill-opacity="0.22"/>
+  <text x="266" y="372" fill="#F8F5FC" font-family="sans-serif" font-size="11" font-weight="600">Farmer -> Dealer Direct Trade &amp; Live Order Sync</text>
+</svg>
